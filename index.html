@@ -1,209 +1,2877 @@
-<!doctype html>
-<html lang="pt-BR">
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="description" content="Anuncie sua marca em nossa rede de mídia DOOH. Conheça as possibilidades de veiculação em telas digitais e solicite uma proposta de campanha.">
-  <meta name="theme-color" content="#0a192f">
-  <title>Vértice Mídia | Mídia DOOH e publicidade digital</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
-  <!-- Meta Pixel Code -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1191028470028008');
-fbq('track', 'PageView');
-</script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=978292808355680&ev=PageView&noscript=1"
-/></noscript>
-<!-- End Meta Pixel Code -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="Vértice Mídia. Publicidade digital em totens LED em pontos comerciais estratégicos de Porto Alegre e Canoas. Conheça nossos planos de veiculação DOOH.">
+    <meta name="theme-color" content="#0A0A0B">
+    <meta name="robots" content="index, follow">
+
+    <title>Vértice Mídia | Publicidade Digital e Mídia DOOH</title>
+
+    <link rel="icon" type="image/png" href="logov.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Tema inicial para evitar flash de cores -->
+    <script>
+        try {
+            const theme =
+                localStorage.getItem('vertice-midia-theme') ||
+                localStorage.getItem('signage-theme');
+
+            if (theme === 'light' || theme === 'dark') {
+                document.documentElement.dataset.theme = theme;
+
+                document.querySelector('meta[name="theme-color"]')
+                    .setAttribute(
+                        'content',
+                        theme === 'light' ? '#F1F2F4' : '#0A0A0B'
+                    );
+            }
+        } catch {
+            // Mantém o tema padrão.
+        }
+    </script>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Meta Pixel Code -->
+    <script>
+        !function(f,b,e,v,n,t,s)
+        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+        n.queue=[];t=b.createElement(e);t.async=!0;
+        t.src=v;s=b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t,s)}(window,document,'script',
+        'https://connect.facebook.net/en_US/fbevents.js');
+
+        fbq('init', '1191028470028008');
+        fbq('track', 'PageView');
+    </script>
+    <!-- End Meta Pixel Code -->
+
+    <script src="script.js" defer></script>
 </head>
+
 <body>
-  <!-- Biblioteca local de símbolos SVG: não utiliza fontes de ícones. -->
-  <svg class="svg-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
-    <symbol id="i-repeat" viewBox="0 0 24 24"><path d="m17 2 4 4-4 4M3 11V9a3 3 0 0 1 3-3h15M7 22l-4-4 4-4m14-1v2a3 3 0 0 1-3 3H3"/></symbol>
-    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/></symbol>
-    <symbol id="i-home" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></symbol>
-    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
-    <symbol id="i-gallery" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m3 17 5-5 4 4 4-5 5 6"/></symbol>
-    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5H4l1.8-4A8.5 8.5 0 1 1 21 11.5Z"/><path d="M8 11h.01M12 11h.01M16 11h.01" stroke-width="2.8"/></symbol>
-    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
-    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.8 14.4A9 9 0 0 1 9.6 3.2 9 9 0 1 0 20.8 14.4Z"/></symbol>
-    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
-    <symbol id="i-up-right" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></symbol>
-    <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7 18a5 5 0 1 1 .8-9.9 6 6 0 0 1 11.3 2.4A4 4 0 0 1 18 18H7Z"/><path d="M12 13v8m-3-3 3 3 3-3"/></symbol>
-    <symbol id="i-slim" viewBox="0 0 24 24"><rect x="8" y="2.5" width="8" height="19" rx="2"/><path d="M4 6v12M20 6v12M10 18.5h4"/></symbol>
-    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4c-9 0-15 3-15 10a6 6 0 0 0 6 6c7 0 10-6 9-16Z"/><path d="M4 21 15 10"/></symbol>
-    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></symbol>
-    <symbol id="i-play" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m10 8 6 4-6 4Z"/></symbol>
-    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 11-8 11s-8-5-8-11a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
-    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
-    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
-    <symbol id="i-bag" viewBox="0 0 24 24"><path d="M4 8h16l1 13H3L4 8Z"/><path d="M8 9V6a4 4 0 0 1 8 0v3"/></symbol>
-    <symbol id="i-health" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 7v10M7 12h10"/></symbol>
-    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18M8 15h2m4 0h2"/></symbol>
-    <symbol id="i-store" viewBox="0 0 24 24"><path d="M3 10 5 4h14l2 6M3 10a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0M5 13v8h14v-8M9 21v-6h6v6"/></symbol>
-    <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M20.7 11.7a8.7 8.7 0 0 1-13 7.6L3 20.6l1.3-4.5a8.7 8.7 0 1 1 16.4-4.4Z"/><path d="M9 8.2c.4-.4.8-.3 1 .2l.8 1.7c.1.3 0 .5-.3.8l-.5.5c.8 1.5 1.9 2.5 3.4 3.2l.5-.6c.2-.3.5-.4.8-.2l1.7.8c.4.2.5.5.3.9-.4.9-1.4 1.2-2.4 1-3.4-.8-6.2-3.7-6.8-6.5-.2-.8.4-1.5 1.5-1.8Z"/></symbol>
-    <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m3 17 5-4 4 3 4-5 5 6"/></symbol>
-  </svg>
-  <a class="skip-link" href="#main">Pular para o conteúdo</a>
-  <header class="header-wrap"><div class="site-header shell">
-    <a class="brand" href="#inicio" aria-label="Vértice Mídia, início"><img class="brand-logo" src="logov.png" width="42" height="42" alt=""><span class="brand-name"><span class="brand-vertice">VÉRTICE</span> <span class="brand-midia">MÍDIA</span></span></a>
-    <span class="header-note"><span class="status-dot"></span> Publicidade digital em pontos estratégicos</span>
-    <div class="header-actions">
-      <button type="button" class="theme-toggle top-theme" id="theme-toggle" aria-label="Alternar tema"><svg aria-hidden="true" class="icon theme-sun"><use href="#i-sun"/></svg><svg aria-hidden="true" class="icon theme-moon"><use href="#i-moon"/></svg></button>
-      <button type="button" class="button button-primary header-cta" data-quote>Anunciar <svg aria-hidden="true" class="icon"><use href="#i-up-right"/></svg></button>
-    </div>
-  </div></header>
-  <main id="main">
-    <section id="inicio" class="hero shell" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <span class="eyebrow"><span class="status-dot"></span> MÍDIA DOOH / PUBLICIDADE DIGITAL</span>
-        <h1 id="hero-title">Sua marca.<br>Onde seu cliente <span class="accent-text">passa.</span></h1>
-        <p class="hero-description">Anuncie em totens digitais em pontos comerciais estratégicos, conforme disponibilidade de veiculação. Leve suas ofertas e campanhas ao público no mundo real, com inserções em vídeo ou imagem.</p>
-        <div class="hero-actions"><button type="button" class="button button-primary" data-quote>Quero anunciar <svg aria-hidden="true" class="icon"><use href="#i-arrow"/></svg></button><a class="button button-outline" href="#vantagens">Conhecer a mídia</a></div>
-        <div class="hero-points"><span><svg aria-hidden="true" class="icon"><use href="#i-check"/></svg> Planos de veiculação</span><span><svg aria-hidden="true" class="icon"><use href="#i-check"/></svg> Campanhas sob medida</span></div>
-      </div>
-      <figure class="hero-media media-slot">
-        <!-- Adicione src="images/hero.webp" ou uma URL real. O fallback desaparece automaticamente quando a imagem carregar. -->
-        <img class="media-image" data-src="" alt="Publicidade digital exibida em um totem instalado em ambiente comercial" decoding="async" fetchpriority="high">
-        <div class="hero-art media-fallback" aria-label="Ilustração conceitual de uma inserção publicitária em tela digital" role="img">
-          <div class="art-grid"></div><div class="art-halo"></div>
-          <div class="art-caption"><span class="art-line"></span> MÍDIA DOOH<br><strong>Publicidade em movimento.</strong></div>
-          <div class="totem-shadow"></div><div class="totem"><div class="totem-screen"><span class="screen-kicker">SUA MARCA / 01</span><div class="screen-orb"></div><div class="screen-text">Seja<br>visto<span>.</span></div><span class="screen-bottom">PUBLICIDADE DIGITAL</span></div><span class="totem-led"></span></div><div class="totem-base"></div>
-          <div class="art-index">01 / CONCEITO</div>
+
+    <!-- =================================================
+         BIBLIOTECA SVG
+         Apenas símbolos utilizados na interface
+    ================================================== -->
+
+    <svg class="svg-library"
+         xmlns="http://www.w3.org/2000/svg"
+         aria-hidden="true">
+
+        <symbol id="i-clock" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="9"/>
+            <path d="M12 7v5l3 2"/>
+        </symbol>
+
+        <symbol id="i-repeat" viewBox="0 0 24 24">
+            <path d="m17 2 4 4-4 4M3 11V9a3 3 0 0 1 3-3h15"/>
+            <path d="m7 22-4-4 4-4m14-1v2a3 3 0 0 1-3 3H3"/>
+        </symbol>
+
+        <symbol id="i-info" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="9"/>
+            <path d="M12 11v5M12 8h.01"/>
+        </symbol>
+
+        <symbol id="i-home" viewBox="0 0 24 24">
+            <path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/>
+        </symbol>
+
+        <symbol id="i-grid" viewBox="0 0 24 24">
+            <rect x="3" y="3" width="7" height="7" rx="1.5"/>
+            <rect x="14" y="3" width="7" height="7" rx="1.5"/>
+            <rect x="3" y="14" width="7" height="7" rx="1.5"/>
+            <rect x="14" y="14" width="7" height="7" rx="1.5"/>
+        </symbol>
+
+        <symbol id="i-gallery" viewBox="0 0 24 24">
+            <rect x="3" y="3" width="18" height="18" rx="3"/>
+            <circle cx="8.5" cy="8.5" r="1.5"/>
+            <path d="m3 17 5-5 4 4 4-5 5 6"/>
+        </symbol>
+
+        <symbol id="i-chat" viewBox="0 0 24 24">
+            <path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5H4l1.8-4A8.5 8.5 0 1 1 21 11.5Z"/>
+            <path d="M8 11h.01M12 11h.01M16 11h.01" stroke-width="2.8"/>
+        </symbol>
+
+        <symbol id="i-sun" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/>
+        </symbol>
+
+        <symbol id="i-moon" viewBox="0 0 24 24">
+            <path d="M20.8 14.4A9 9 0 0 1 9.6 3.2 9 9 0 1 0 20.8 14.4Z"/>
+        </symbol>
+
+        <symbol id="i-arrow" viewBox="0 0 24 24">
+            <path d="M4 12h15m-6-6 6 6-6 6"/>
+        </symbol>
+
+        <symbol id="i-up-right" viewBox="0 0 24 24">
+            <path d="M6 18 18 6M7 6h11v11"/>
+        </symbol>
+
+        <symbol id="i-pin" viewBox="0 0 24 24">
+            <path d="M20 10c0 6-8 11-8 11s-8-5-8-11a8 8 0 1 1 16 0Z"/>
+            <circle cx="12" cy="10" r="2.5"/>
+        </symbol>
+
+        <symbol id="i-check" viewBox="0 0 24 24">
+            <path d="m5 12 4 4L19 6"/>
+        </symbol>
+
+        <symbol id="i-close" viewBox="0 0 24 24">
+            <path d="m6 6 12 12M18 6 6 18"/>
+        </symbol>
+
+        <symbol id="i-health" viewBox="0 0 24 24">
+            <rect x="3" y="3" width="18" height="18" rx="4"/>
+            <path d="M12 7v10M7 12h10"/>
+        </symbol>
+
+        <symbol id="i-calendar" viewBox="0 0 24 24">
+            <rect x="3" y="5" width="18" height="16" rx="3"/>
+            <path d="M7 3v4m10-4v4M3 10h18M8 15h2m4 0h2"/>
+        </symbol>
+
+        <symbol id="i-store" viewBox="0 0 24 24">
+            <path d="M3 10 5 4h14l2 6M3 10a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0"/>
+            <path d="M5 13v8h14v-8M9 21v-6h6v6"/>
+        </symbol>
+
+        <symbol id="i-whatsapp" viewBox="0 0 24 24">
+            <path d="M20.7 11.7a8.7 8.7 0 0 1-13 7.6L3 20.6l1.3-4.5a8.7 8.7 0 1 1 16.4-4.4Z"/>
+            <path d="M9 8.2c.4-.4.8-.3 1 .2l.8 1.7c.1.3 0 .5-.3.8l-.5.5c.8 1.5 1.9 2.5 3.4 3.2l.5-.6c.2-.3.5-.4.8-.2l1.7.8c.4.2.5.5.3.9-.4.9-1.4 1.2-2.4 1-3.4-.8-6.2-3.7-6.8-6.5-.2-.8.4-1.5 1.5-1.8Z"/>
+        </symbol>
+
+        <symbol id="i-image" viewBox="0 0 24 24">
+            <rect x="3" y="4" width="18" height="16" rx="2"/>
+            <circle cx="9" cy="9" r="2"/>
+            <path d="m3 17 5-4 4 3 4-5 5 6"/>
+        </symbol>
+
+        <symbol id="i-slim" viewBox="0 0 24 24">
+            <rect x="8" y="2.5" width="8" height="19" rx="2"/>
+            <path d="M4 6v12M20 6v12M10 18.5h4"/>
+        </symbol>
+
+        <symbol id="i-eye" viewBox="0 0 24 24">
+            <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/>
+            <circle cx="12" cy="12" r="3"/>
+        </symbol>
+
+        <symbol id="i-play" viewBox="0 0 24 24">
+            <rect x="3" y="4" width="18" height="16" rx="3"/>
+            <path d="m10 8 6 4-6 4Z"/>
+        </symbol>
+
+        <symbol id="i-map" viewBox="0 0 24 24">
+            <path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3V6Z"/>
+            <path d="M9 3v15M15 6v15"/>
+        </symbol>
+
+        <symbol id="i-compass" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="9"/>
+            <path d="m16 8-2.5 5.5L8 16l2.5-5.5L16 8Z"/>
+        </symbol>
+
+        <symbol id="i-instagram" viewBox="0 0 24 24">
+            <rect x="3" y="3" width="18" height="18" rx="5"/>
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M17.5 6.5h.01" stroke-width="3"/>
+        </symbol>
+
+        <symbol id="i-linkedin" viewBox="0 0 24 24">
+            <rect x="3" y="3" width="18" height="18" rx="3"/>
+            <path d="M8 10v7M8 7h.01M12 17v-7m0 3a3 3 0 0 1 6 0v4"/>
+        </symbol>
+
+        <symbol id="i-cloud" viewBox="0 0 24 24">
+            <path d="M7 18H5a4 4 0 0 1-.5-8A7.5 7.5 0 0 1 19 9.5a4.3 4.3 0 0 1 0 8.5h-2"/>
+            <path d="M12 10v11m-4-4 4 4 4-4"/>
+        </symbol>
+
+        <symbol id="i-users" viewBox="0 0 24 24">
+            <circle cx="9" cy="7" r="3"/>
+            <path d="M2 21v-2a6 6 0 0 1 6-6h2a6 6 0 0 1 6 6v2"/>
+            <path d="M16 4a3 3 0 0 1 0 6m2 3a5 5 0 0 1 4 5v3"/>
+        </symbol>
+
+        <symbol id="i-file" viewBox="0 0 24 24">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/>
+            <path d="M14 2v6h6M8 13h8m-8 4h8"/>
+        </symbol>
+
+    </svg>
+
+    <!-- Meta Pixel fallback -->
+    <noscript>
+        <img
+            height="1"
+            width="1"
+            alt=""
+            style="display:none"
+            src="https://www.facebook.com/tr?id=978292808355680&ev=PageView&noscript=1"
+        >
+    </noscript>
+
+    <a class="skip-link" href="#main">
+        Pular para o conteúdo
+    </a>
+
+    <!-- =================================================
+         HEADER FLUTUANTE SUPERIOR
+    ================================================== -->
+
+    <header class="header-wrap">
+
+        <div class="site-header">
+
+            <a class="brand"
+               href="#inicio"
+               aria-label="Vértice Mídia, início">
+
+                <img class="brand-logo"
+                     src="logov.png"
+                     width="42"
+                     height="42"
+                     alt="">
+
+                <span class="brand-name">
+                    <span class="brand-vertice">VÉRTICE</span>
+                    <span class="brand-midia">MÍDIA</span>
+                </span>
+
+            </a>
+
+            <span class="header-note">
+                <span class="status-dot" aria-hidden="true"></span>
+                Publicidade digital em pontos estratégicos
+            </span>
+
+            <div class="header-actions">
+
+                <button type="button"
+                        id="theme-toggle"
+                        class="theme-toggle"
+                        aria-label="Ativar modo claro"
+                        title="Alternar tema">
+
+                    <svg class="icon theme-sun" aria-hidden="true">
+                        <use href="#i-sun"/>
+                    </svg>
+
+                    <svg class="icon theme-moon" aria-hidden="true">
+                        <use href="#i-moon"/>
+                    </svg>
+
+                </button>
+
+                <button type="button"
+                        class="button button-primary header-cta"
+                        data-quote>
+
+                    Anunciar
+
+                    <svg class="icon" aria-hidden="true">
+                        <use href="#i-up-right"/>
+                    </svg>
+
+                </button>
+
+            </div>
+
         </div>
-        <figcaption class="media-caption"><span><svg aria-hidden="true" class="icon"><use href="#i-image"/></svg> Espaço de mídia principal</span><span>Imagem ilustrativa</span></figcaption>
-      </figure>
-    </section>
-    <section class="value-strip" aria-label="Diferenciais da solução"><div class="shell value-inner"><div><span>01</span> Presença no mundo real</div><div><span>02</span> Anúncios em vídeo e imagem</div><div><span>03</span> Planos flexíveis</div></div></section>
-    <section id="vantagens" class="section shell" aria-labelledby="features-title">
-      <div class="section-heading"><div><span class="eyebrow">01 / VANTAGENS DA MÍDIA</span><h2 id="features-title">Mais presença.<br>Mais oportunidades.</h2></div><p>Alcance pessoas em sua rotina e escolha uma estratégia de veiculação alinhada ao objetivo da sua marca.</p></div>
-      <div class="feature-grid">
-        <article class="feature-card"><span class="feature-icon"><svg aria-hidden="true" class="icon"><use href="#i-eye"/></svg></span><span class="card-number">01</span><h3>Visibilidade estratégica</h3><p>Exponha sua marca em ambientes de circulação e permanência, com mensagens que fazem parte da jornada do público.</p></article>
-        <article class="feature-card"><span class="feature-icon"><svg aria-hidden="true" class="icon"><use href="#i-play"/></svg></span><span class="card-number">02</span><h3>Inserções dinâmicas</h3><p>Divulgue ofertas, lançamentos e campanhas institucionais em vídeo ou imagem, conforme os formatos disponíveis.</p></article>
-        <article class="feature-card"><span class="feature-icon"><svg aria-hidden="true" class="icon"><use href="#i-pin"/></svg></span><span class="card-number">03</span><h3>Segmentação por local</h3><p>Escolha pontos de exibição compatíveis com seu público e com a região que deseja atingir, conforme disponibilidade.</p></article>
-        <article class="feature-card"><span class="feature-icon"><svg aria-hidden="true" class="icon"><use href="#i-calendar"/></svg></span><span class="card-number">04</span><h3>Planos flexíveis</h3><p>Planeje ações pontuais ou presença contínua, com períodos de veiculação e condições ajustados à sua campanha.</p></article>
-      </div>
-      <div class="model-panel"><div><span class="eyebrow">VEICULAÇÃO SOB MEDIDA</span><h3>Sua campanha, sua estratégia.</h3><p>Você contrata espaço publicitário, não equipamentos. Nossa proposta define pontos disponíveis, período, frequência de inserções, formatos de mídia e condições de veiculação.</p></div><a class="button button-outline" href="#planos">Consultar planos <svg aria-hidden="true" class="icon"><use href="#i-arrow"/></svg></a></div>
-    </section>
-    <section class="section gallery-section" id="galeria" aria-labelledby="gallery-title"><div class="shell">
-      <div class="section-heading"><div><span class="eyebrow">02 / PONTOS DE MÍDIA</span><h2 id="gallery-title">Onde sua marca<br>pode ganhar espaço.</h2></div><p>Explore os tipos de ambiente em que sua campanha pode aparecer. As categorias são ilustrativas; confirme os pontos ativos e disponíveis na proposta.</p></div>
-      <div class="gallery-grid">
-        <!-- Imagens da galeria: mantenha os arquivos PNG nos caminhos indicados. -->
-        <figure class="gallery-card"><div class="gallery-media media-slot media-clinic"><img class="media-image" src="saude.png" data-src="saude.png" alt="Totem digital na recepção de uma clínica" loading="lazy" decoding="async"><div class="media-fallback gallery-art" aria-hidden="true"><svg aria-hidden="true" class="icon"><use href="#i-health"/></svg><span>INSERIR FOTO / 01</span></div><span class="gallery-tag">Saúde</span></div><figcaption><div><h3>Clínicas e recepções</h3><p>Exposição de campanhas em ambientes de espera e permanência.</p></div><svg aria-hidden="true" class="icon"><use href="#i-up-right"/></svg></figcaption></figure>
-        <figure class="gallery-card"><div class="gallery-media media-slot media-retail"><img class="media-image" src="varejo.png" data-src="varejo.png" alt="Totem digital em uma loja de varejo" loading="lazy" decoding="async"><div class="media-fallback gallery-art" aria-hidden="true"><svg aria-hidden="true" class="icon"><use href="#i-store"/></svg><span>INSERIR FOTO / 02</span></div><span class="gallery-tag">Varejo</span></div><figcaption><div><h3>Lojas e pontos de venda</h3><p>Divulgação de ofertas e serviços em contextos de consumo local.</p></div><svg aria-hidden="true" class="icon"><use href="#i-up-right"/></svg></figcaption></figure>
-      </div>
-    </div></section>
-    <!-- Planos comerciais: sem valores fictícios ou estimativas de audiência. -->
-    <section id="planos" class="section shell" aria-labelledby="plans-title">
-      <div class="section-heading"><div><span class="eyebrow">03 / FORMATOS DE MÍDIA</span><h2 id="plans-title">Planos de exibição e pacotes</h2></div><p>Formatos estruturados por tempo de inserção e frequência na programação. Solicite uma proposta personalizada conforme o ponto escolhido.</p></div>
-      <div class="plans-grid">
-        <article class="plan-card">
-          <div class="plan-top"><h3>Básico</h3></div>
-          <p class="plan-price">Consulte valores</p>
-          <p class="plan-description">Presença constante para iniciar sua comunicação digital.</p>
-          <div class="plan-specs"><span><svg aria-hidden="true" class="icon"><use href="#i-clock"/></svg>Inserções de 10 segundos</span><span><svg aria-hidden="true" class="icon"><use href="#i-repeat"/></svg>Frequência padrão na grade</span></div>
-          <ul class="plan-benefits"><li><svg aria-hidden="true" class="icon"><use href="#i-check"/></svg><span>Exibição em totem LED vertical de 43&quot;</span></li><li><svg aria-hidden="true" class="icon"><use href="#i-check"/></svg><span>Rotação contínua ao longo do expediente comercial</span></li><li><svg aria-hidden="true" class="icon"><use href="#i-check"/></svg><span>Suporte para adequação de arte estática ou vídeo</span></li></ul>
-          <button type="button" class="button button-outline" data-quote data-plan="Básico" aria-label="Solicitar orçamento do plano Básico">Solicitar orçamento <svg aria-hidden="true" class="icon"><use href="#i-arrow"/></svg></button>
+
+    </header>
+
+    <main id="main" tabindex="-1">
+
+        <!-- =============================================
+             HERO COM BACKGROUND INTERATIVO
+        ============================================== -->
+
+        <section id="inicio"
+                 class="hero shell"
+                 aria-labelledby="hero-title">
+
+            <div class="hero-ambient" aria-hidden="true">
+                <div class="hero-architecture"></div>
+                <div class="hero-glow"></div>
+            </div>
+
+            <div class="hero-copy">
+
+                <span class="eyebrow eyebrow-pill">
+                    <span class="status-dot" aria-hidden="true"></span>
+                    MÍDIA DOOH / PUBLICIDADE DIGITAL
+                </span>
+
+                <h1 id="hero-title">
+                    Sua marca.<br>
+                    Onde seu cliente
+                    <span class="accent-text">passa.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Tenha presença diária em pontos de alto fluxo
+                    de Porto Alegre e Canoas. Veicule anúncios em
+                    vídeo ou imagem em telas verticais de 43 polegadas,
+                    com planos comerciais claros e formatos de
+                    exibição pensados para marcas e agências.
+                </p>
+
+                <div class="hero-actions">
+
+                    <button type="button"
+                            class="button button-primary"
+                            data-quote>
+
+                        Quero anunciar
+
+                        <svg class="icon" aria-hidden="true">
+                            <use href="#i-arrow"/>
+                        </svg>
+
+                    </button>
+
+                    <a class="button button-outline"
+                       href="#vantagens">
+                        Conhecer a mídia
+                    </a>
+
+                </div>
+
+                <div class="hero-points">
+
+                    <span>
+                        <svg class="icon" aria-hidden="true">
+                            <use href="#i-check"/>
+                        </svg>
+                        Planos de veiculação
+                    </span>
+
+                    <span>
+                        <svg class="icon" aria-hidden="true">
+                            <use href="#i-check"/>
+                        </svg>
+                        Campanhas sob medida
+                    </span>
+
+                </div>
+
+            </div>
+
+            <figure class="hero-media media-slot">
+
+                <!--
+                    Preencha data-src para substituir a composição
+                    ilustrativa por uma fotografia futuramente.
+                -->
+
+                <img class="media-image"
+                     data-src=""
+                     alt="Totem digital da Vértice Mídia em ambiente comercial"
+                     fetchpriority="high"
+                     decoding="async">
+
+                <div class="hero-art media-fallback"
+                     role="img"
+                     aria-label="Representação visual de um totem vertical de publicidade digital">
+
+                    <div class="art-grid"></div>
+                    <div class="art-halo"></div>
+
+                    <div class="art-caption">
+
+                        <span class="art-line"></span>
+
+                        DIGITAL OUT OF HOME
+
+                        <strong>
+                            Publicidade<br>
+                            em movimento.
+                        </strong>
+
+                    </div>
+
+                    <div class="totem-shadow"></div>
+
+                    <div class="totem">
+
+                        <div class="totem-screen">
+
+                            <span class="screen-kicker">
+                                REDE DOOH • POA &amp; CANOAS
+                            </span>
+
+                            <div class="screen-orb"></div>
+                            <div class="screen-orb screen-orb-secondary"></div>
+
+                            <span class="screen-text">
+                                Seja<br>visto<span>.</span>
+                            </span>
+
+                            <span class="screen-bottom">
+                                SUA MARCA EM EVIDÊNCIA
+                            </span>
+
+                        </div>
+
+                        <span class="totem-led"></span>
+
+                    </div>
+
+                    <div class="totem-base"></div>
+
+                    <span class="art-index">
+                        01 / DIGITAL SIGNAGE
+                    </span>
+
+                </div>
+
+                <figcaption class="media-caption">
+
+                    <span>
+                        <svg class="icon" aria-hidden="true">
+                            <use href="#i-slim"/>
+                        </svg>
+                        Totem LED Vertical 43" em operação
+                    </span>
+
+                    <span>Exibição Full HD</span>
+
+                </figcaption>
+
+            </figure>
+
+        </section>
+
+        <!-- =============================================
+             FAIXA DE VALOR
+        ============================================== -->
+
+        <section class="value-strip"
+                 aria-label="Diferenciais da Vértice Mídia">
+
+            <div class="shell value-inner">
+
+                <div class="value-item">
+                    <span class="value-number">01</span>
+                    <span>Presença no mundo real</span>
+                </div>
+
+                <div class="value-item">
+                    <span class="value-number">02</span>
+                    <span>Anúncios em vídeo e imagem</span>
+                </div>
+
+                <div class="value-item">
+                    <span class="value-number">03</span>
+                    <span>Planos flexíveis</span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- =============================================
+             VANTAGENS
+        ============================================== -->
+
+        <section id="vantagens"
+                 class="section shell"
+                 aria-labelledby="features-title">
+
+            <div class="section-heading reveal">
+
+                <div>
+
+                    <span class="eyebrow">
+                        01 / VANTAGENS DA MÍDIA
+                    </span>
+
+                    <h2 id="features-title">
+                        Mais presença.<br>
+                        Mais oportunidades.
+                    </h2>
+
+                </div>
+
+                <p>
+                    Uma forma estratégica de aproximar sua empresa
+                    do público, levando mensagens relevantes aos
+                    ambientes que fazem parte da rotina das pessoas.
+                </p>
+
+            </div>
+
+            <div class="feature-grid">
+
+                <article class="feature-card reveal">
+
+                    <span class="feature-icon">
+                        <svg class="icon" aria-hidden="true">
+                            <use href="#i-eye"/>
+                        </svg>
+                    </span>
+
+                    <span class="card-number">01</span>
+
+                    <h3>Visibilidade estratégica</h3>
+
+                    <p>
+                        Posicione sua marca em ambientes de circulação
+                        e permanência, ampliando as oportunidades
+                        de contato com potenciais clientes.
+                    </p>
+
+                </article>
+
+                <article class="feature-card reveal">
+
+                    <span class="feature-icon">
+                        <svg class="icon" aria-hidden="true">
+                            <use href="#i-play"/>
+                        </svg>
+                    </span>
+
+                    <span class="card-number">02</span>
+
+                    <h3>Inserções dinâmicas</h3>
+
+                    <p>
+                        Apresente produtos, serviços, promoções
+                        e campanhas institucionais em formatos
+                        de vídeo ou imagem.
+                    </p>
+
+                </article>
+
+                <article class="feature-card reveal">
+
+                    <span class="feature-icon">
+                        <svg class="icon" aria-hidden="true">
+                            <use href="#i-pin"/>
+                        </svg>
+                    </span>
+
+                    <span class="card-number">03</span>
+
+                    <h3>Segmentação por local</h3>
+
+                    <p>
+                        Escolha pontos de mídia compatíveis com
+                        seu segmento, sua região de atuação e
+                        o perfil do público que deseja alcançar.
+                    </p>
+
+                </article>
+
+                <article class="feature-card reveal">
+
+                    <span class="feature-icon">
+                        <svg class="icon" aria-hidden="true">
+                            <use href="#i-calendar"/>
+                        </svg>
+                    </span>
+
+                    <span class="card-number">04</span>
+
+                    <h3>Planos flexíveis</h3>
+
+                    <p>
+                        Desenvolva campanhas pontuais ou contínuas,
+                        com diferentes tempos de inserção e
+                        frequências de exibição.
+                    </p>
+
+                </article>
+
+            </div>
+
+            <div class="model-panel reveal">
+
+                <div class="model-content">
+
+                    <span class="eyebrow">
+                        VEICULAÇÃO SOB MEDIDA
+                    </span>
+
+                    <h3>Sua campanha, sua estratégia.</h3>
+
+                    <p>
+                        Você contrata espaço publicitário, não
+                        equipamentos. A Vértice Mídia organiza
+                        a veiculação da sua campanha considerando
+                        os pontos disponíveis, o período contratado,
+                        a frequência e os formatos de exibição.
+                    </p>
+
+                </div>
+
+                <a class="button button-outline"
+                   href="#planos">
+
+                    Consultar planos
+
+                    <svg class="icon" aria-hidden="true">
+                        <use href="#i-arrow"/>
+                    </svg>
+
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- =============================================
+             GALERIA DE APLICAÇÕES
+        ============================================== -->
+
+        <section id="galeria"
+                 class="section gallery-section"
+                 aria-labelledby="gallery-title">
+
+            <div class="shell">
+
+                <div class="section-heading reveal">
+
+                    <div>
+
+                        <span class="eyebrow">
+                            02 / AMBIENTES DE MÍDIA
+                        </span>
+
+                        <h2 id="gallery-title">
+                            Onde sua marca<br>
+                            pode ganhar espaço.
+                        </h2>
+
+                    </div>
+
+                    <p>
+                        Comunicação visual inserida em ambientes
+                        comerciais reais, criando novas oportunidades
+                        de contato entre empresas e consumidores.
+                    </p>
+
+                </div>
+
+                <div class="gallery-grid">
+
+                    <figure class="gallery-card reveal">
+
+                        <div class="gallery-media media-slot media-clinic">
+
+                            <img class="media-image"
+                                 src="saude.png"
+                                 data-src="saude.png"
+                                 alt="Totem digital de publicidade em uma recepção de clínica"
+                                 loading="lazy"
+                                 decoding="async">
+
+                            <div class="media-fallback gallery-art"
+                                 aria-hidden="true">
+
+                                <svg class="icon">
+                                    <use href="#i-health"/>
+                                </svg>
+
+                            </div>
+
+                            <span class="gallery-tag">
+                                <svg class="icon" aria-hidden="true">
+                                    <use href="#i-health"/>
+                                </svg>
+                                Saúde
+                            </span>
+
+                        </div>
+
+                        <figcaption>
+
+                            <div>
+
+                                <h3>Clínicas e recepções</h3>
+
+                                <p>
+                                    Exposição de campanhas em ambientes
+                                    de espera e permanência, proporcionando
+                                    oportunidades de contato com o público.
+                                </p>
+
+                            </div>
+
+                            <svg class="icon gallery-arrow" aria-hidden="true">
+                                <use href="#i-up-right"/>
+                            </svg>
+
+                        </figcaption>
+
+                    </figure>
+
+                    <figure class="gallery-card reveal">
+
+                        <div class="gallery-media media-slot media-retail">
+
+                            <img class="media-image"
+                                 src="varejo.png"
+                                 data-src="varejo.png"
+                                 alt="Totem digital de publicidade em uma loja de varejo"
+                                 loading="lazy"
+                                 decoding="async">
+
+                            <div class="media-fallback gallery-art"
+                                 aria-hidden="true">
+
+                                <svg class="icon">
+                                    <use href="#i-store"/>
+                                </svg>
+
+                            </div>
+
+                            <span class="gallery-tag">
+                                <svg class="icon" aria-hidden="true">
+                                    <use href="#i-store"/>
+                                </svg>
+                                Varejo
+                            </span>
+
+                        </div>
+
+                        <figcaption>
+
+                            <div>
+
+                                <h3>Lojas e pontos de venda</h3>
+
+                                <p>
+                                    Divulgação de marcas, ofertas e serviços
+                                    em ambientes comerciais conectados
+                                    à rotina de consumo local.
+                                </p>
+
+                            </div>
+
+                            <svg class="icon gallery-arrow" aria-hidden="true">
+                                <use href="#i-up-right"/>
+                            </svg>
+
+                        </figcaption>
+
+                    </figure>
+
+                </div>
+
+                <p class="section-note reveal">
+
+                    <svg class="icon" aria-hidden="true">
+                        <use href="#i-info"/>
+                    </svg>
+
+                    Conheça as aplicações da mídia digital e consulte
+                    os pontos disponíveis para sua campanha.
+
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- =============================================
+             PLANOS DE EXIBIÇÃO
+        ============================================== -->
+
+        <section id="planos"
+                 class="section shell plans-section"
+                 aria-labelledby="plans-title">
+
+            <div class="section-heading reveal">
+
+                <div>
+
+                    <span class="eyebrow">
+                        03 / FORMATOS DE VEICULAÇÃO
+                    </span>
+
+                    <h2 id="plans-title">
+                        Planos de exibição<br>
+                        e pacotes.
+                    </h2>
+
+                </div>
+
+                <p>
+                    Formatos estruturados por tempo de inserção e
+                    frequência na programação. Solicite uma proposta
+                    personalizada conforme o ponto escolhido.
+                </p>
+
+            </div>
+
+            <div class="plans-grid">
+
+                <!-- BÁSICO -->
+
+                <article class="plan-card reveal">
+
+                    <div class="plan-top">
+
+                        <span class="plan-label">
+                            01 / ESSENCIAL
+                        </span>
+
+                        <h3>Básico</h3>
+
+                        <div class="plan-price">
+                            Consulte valores
+                        </div>
+
+                        <p class="plan-description">
+                            Presença constante para iniciar
+                            sua comunicação digital.
+                        </p>
+
+                    </div>
+
+                    <div class="plan-specifications">
+
+                        <div class="plan-spec">
+
+                            <svg class="icon" aria-hidden="true">
+                                <use href="#i-clock"/>
+                            </svg>
+
+                            <div>
+                                <small>Duração da inserção</small>
+                                <strong>10 segundos</strong>
+                            </div>
+
+                        </div>
+
+                        <div class="plan-spec">
+
+                            <svg class="icon" aria-hidden="true">
+                                <use href="#i-repeat"/>
+                            </svg>
+
+                            <div>
+                                <small>Frequência</small>
+                                <strong>Frequência padrão na grade</strong>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <ul class="plan-benefits">
+
+                        <li>
+                            <svg class="icon" aria-hidden="true">
+                                <use href="#i-check"/>
+                            </svg>
+                            Exibição em totem LED vertical de 43"
+                        </li>
+
+                        <li>
+                            <svg class="icon" aria-hidden="true">
+                                <use href="#i-check"/>
+                            </svg>
+                            Rotação contínua ao longo do expediente comercial
+                        </li>
+
+                        <li>
+                            <svg class="icon" aria-hidden="true">
+                                <use href="#i-check"/>
+                            </svg>
+                            Suporte para adequação de arte estática ou vídeo
+                        </li>
+
+                    </ul>
+
+                    <button type="button"
+                            class="button button-outline plan-button"
+                            data-quote
+                            data-plan="Básico">
+
+                        Solicitar orçamento
+
+                        <svg class="icon" aria-hidden="true">
+                            <use href="#i-arrow"/>
+                        </svg>
+
+                    </button>
+
+                </article>
+
+                <!-- DESTAQUE -->
+
+                <article class="plan-card plan-featured reveal">
+
+                    <div class="plan-top">
+
+                        <div class="plan-label-row">
+
+                            <span class="plan-label">
+                                02 / PERFORMANCE
+                            </span>
+
+                            <span class="featured-badge">
+                                EM DESTAQUE
+                            </span>
+
+                        </div>
+
+                        <h3>Destaque</h3>
+
+                        <div class="plan-price">
+                            Consulte valores
+                        </div>
+
+                        <p class="plan-description">
+                            Maior tempo de tela e
+                            mais repetições por hora.
+                        </p>
+
+                    </div>
+
+                    <div class="plan-specifications">
+
+                        <div class="plan-spec">
+
+                            <svg class="icon" aria-hidden="true">
+                                <use href="#i-clock"/>
+                            </svg>
+
+                            <div>
+                                <small>Duração da inserção</small>
+                                <strong>15 segundos</strong>
+                            </div>
+
+                        </div>
+
+                        <div class="plan-spec">
+
+                            <svg class="icon" aria-hidden="true">
+                                <use href="#i-repeat"/>
+                            </svg>
+
+                            <div>
+                                <small>Frequência</small>
+                                <strong>Frequência ampliada na grade</strong>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <ul class="plan-benefits">
+
+                        <li>
+                            <svg class="icon" aria-hidden="true">
+                                <use href="#i-check"/>
+                            </svg>
+                            Mais inserções por ciclo de programação
+                        </li>
+
+                        <li>
+                            <svg class="icon" aria-hidden="true">
+                                <use href="#i-check"/>
+                            </svg>
+                            Ideal para campanhas promocionais e lançamento de serviços
+                        </li>
+
+                        <li>
+                            <svg class="icon" aria-hidden="true">
+                                <use href="#i-check"/>
+                            </svg>
+                            Troca de criativo sob consulta durante a vigência
+                        </li>
+
+                    </ul>
+
+                    <button type="button"
+                            class="button button-primary plan-button"
+                            data-quote
+                            data-plan="Destaque">
+
+                        Solicitar orçamento
+
+                        <svg class="icon" aria-hidden="true">
+                            <use href="#i-arrow"/>
+                        </svg>
+
+                    </button>
+
+                </article>
+
+                <!-- PREMIUM -->
+
+                <article class="plan-card reveal">
+
+                    <div class="plan-top">
+
+                        <span class="plan-label">
+                            03 / ESTRATÉGICO
+                        </span>
+
+                        <h3>Premium</h3>
+
+                        <div class="plan-price">
+                            Consulte valores
+                        </div>
+
+                        <p class="plan-description">
+                            Máxima recorrência e prioridade
+                            para campanhas estratégicas.
+                        </p>
+
+                    </div>
+
+                    <div class="plan-specifications">
+
+                        <div class="plan-spec">
+
+                            <svg class="icon" aria-hidden="true">
+                                <use href="#i-clock"/>
+                            </svg>
+
+                            <div>
+                                <small>Duração da inserção</small>
+                                <strong>20 a 30 segundos</strong>
+                            </div>
+
+                        </div>
+
+                        <div class="plan-spec">
+
+                            <svg class="icon" aria-hidden="true">
+                                <use href="#i-repeat"/>
+                            </svg>
+
+                            <div>
+                                <small>Frequência</small>
+                                <strong>Alta frequência na programação</strong>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <ul class="plan-benefits">
+
+                        <li>
+                            <svg class="icon" aria-hidden="true">
+                                <use href="#i-check"/>
+                            </svg>
+                            Maior tempo de exibição para mensagens completas
+                        </li>
+
+                        <li>
+                            <svg class="icon" aria-hidden="true">
+                                <use href="#i-check"/>
+                            </svg>
+                            Prioridade de rotação na grade diária
+                        </li>
+
+                        <li>
+                            <svg class="icon" aria-hidden="true">
+                                <use href="#i-check"/>
+                            </svg>
+                            Atendimento consultivo dedicado para múltiplos pontos
+                        </li>
+
+                    </ul>
+
+                    <button type="button"
+                            class="button button-outline plan-button"
+                            data-quote
+                            data-plan="Premium">
+
+                        Solicitar orçamento
+
+                        <svg class="icon" aria-hidden="true">
+                            <use href="#i-arrow"/>
+                        </svg>
+
+                    </button>
+
+                </article>
+
+            </div>
+
+            <p class="section-note reveal">
+
+                <svg class="icon" aria-hidden="true">
+                    <use href="#i-info"/>
+                </svg>
+
+                Valores, frequências de inserção e condições comerciais
+                são definidos conforme a disponibilidade e a proposta contratada.
+
+            </p>
+
+            <div class="mediakit-banner reveal">
+
+                <span class="mediakit-banner-icon">
+
+                    <svg class="icon" aria-hidden="true">
+                        <use href="#i-file"/>
+                    </svg>
+
+                </span>
+
+                <div class="mediakit-banner-content">
+
+                    <h3>Planejamento de mídia para empresas e agências</h3>
+
+                    <p>
+                        Consulte nossa apresentação comercial com
+                        informações de audiência, formatos de exibição,
+                        pontos de mídia e condições de veiculação.
+                    </p>
+
+                </div>
+
+                <button type="button"
+                        class="button button-outline mediakit-button"
+                        data-mediakit>
+
+                    <svg class="icon" aria-hidden="true">
+                        <use href="#i-cloud"/>
+                    </svg>
+
+                    Baixar Mídia Kit (PDF)
+
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- =============================================
+             PONTOS COMERCIAIS E MAPAS
+        ============================================== -->
+
+        <section id="pontos"
+                 class="section locations-section"
+                 aria-labelledby="locations-title">
+
+            <div class="shell">
+
+                <div class="section-heading reveal">
+
+                    <div>
+
+                        <span class="eyebrow">
+                            04 / PONTOS COMERCIAIS
+                        </span>
+
+                        <h2 id="locations-title">
+                            Onde anunciar.
+                        </h2>
+
+                    </div>
+
+                    <p>
+                        Pontos comerciais em Porto Alegre e Região
+                        Metropolitana. Consulte nossa equipe para
+                        confirmar disponibilidade e cronograma
+                        de instalação em cada local.
+                    </p>
+
+                </div>
+
+                <div class="locations-grid">
+
+                    <!-- POP CENTER -->
+
+                    <article class="location-card reveal">
+
+                        <div class="location-content">
+
+                            <div class="location-top">
+
+                                <span class="location-icon">
+                                    <svg class="icon" aria-hidden="true">
+                                        <use href="#i-pin"/>
+                                    </svg>
+                                </span>
+
+                                <span class="location-city">
+                                    Porto Alegre - RS
+                                </span>
+
+                            </div>
+
+                            <h3>Pop Center</h3>
+
+                            <span class="location-spec">
+
+                                <svg class="icon" aria-hidden="true">
+                                    <use href="#i-slim"/>
+                                </svg>
+
+                                Totem LED Vertical 43"
+
+                            </span>
+
+                            <p>
+                                Ponto comercial estratégico no centro
+                                de Porto Alegre para marcas que buscam
+                                presença visual contínua no varejo urbano.
+                            </p>
+
+                            <address class="location-address">
+
+                                <svg class="icon" aria-hidden="true">
+                                    <use href="#i-pin"/>
+                                </svg>
+
+                                <span>
+                                    Av. Júlio de Castilhos, 150 - Centro Histórico,
+                                    Porto Alegre - RS
+                                </span>
+
+                            </address>
+
+                            <div class="audience-panel">
+
+                                <span class="audience-icon">
+                                    <svg class="icon" aria-hidden="true">
+                                        <use href="#i-users"/>
+                                    </svg>
+                                </span>
+
+                                <div class="audience-content">
+
+                                    <span class="audience-label">
+                                        FLUXO MENSAL ESTIMADO
+                                    </span>
+
+                                    <strong class="audience-value">
+                                        +450 mil
+                                        <span>pessoas/mês</span>
+                                    </strong>
+
+                                    <p>
+                                        Circulação mensal estimada
+                                        no varejo central.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <button type="button"
+                                class="map-preview map-poa"
+                                data-map="pop-center"
+                                aria-label="Ver localização do Pop Center no mapa">
+
+                            <span class="map-grid" aria-hidden="true"></span>
+
+                            <span class="map-block map-block-one" aria-hidden="true"></span>
+                            <span class="map-block map-block-two" aria-hidden="true"></span>
+                            <span class="map-block map-block-three" aria-hidden="true"></span>
+
+                            <span class="map-road map-road-one" aria-hidden="true"></span>
+                            <span class="map-road map-road-two" aria-hidden="true"></span>
+                            <span class="map-road map-road-three" aria-hidden="true"></span>
+
+                            <span class="map-preview-label">
+                                PORTO ALEGRE / RS
+                            </span>
+
+                            <span class="map-compass">
+
+                                <svg class="icon" aria-hidden="true">
+                                    <use href="#i-compass"/>
+                                </svg>
+
+                            </span>
+
+                            <span class="map-marker">
+
+                                <span class="map-marker-pulse"></span>
+
+                                <span class="map-marker-core">
+                                    <svg class="icon" aria-hidden="true">
+                                        <use href="#i-pin"/>
+                                    </svg>
+                                </span>
+
+                            </span>
+
+                            <span class="map-point-name">
+                                Pop Center
+                            </span>
+
+                            <span class="map-action">
+
+                                <svg class="icon" aria-hidden="true">
+                                    <use href="#i-map"/>
+                                </svg>
+
+                                <span>Ver localização no mapa</span>
+
+                                <svg class="icon" aria-hidden="true">
+                                    <use href="#i-up-right"/>
+                                </svg>
+
+                            </span>
+
+                            <span class="map-disclaimer">
+                                Mapa ilustrativo
+                            </span>
+
+                        </button>
+
+                        <div class="location-bottom">
+
+                            <p class="location-note">
+
+                                <svg class="icon" aria-hidden="true">
+                                    <use href="#i-info"/>
+                                </svg>
+
+                                Disponibilidade e instalação
+                                sujeitas a confirmação.
+
+                            </p>
+
+                            <button type="button"
+                                    class="button button-outline"
+                                    data-quote
+                                    data-point="Pop Center - Porto Alegre">
+
+                                Consultar este ponto
+
+                                <svg class="icon" aria-hidden="true">
+                                    <use href="#i-arrow"/>
+                                </svg>
+
+                            </button>
+
+                        </div>
+
+                    </article>
+
+                    <!-- INTERCITY CANOAS -->
+
+                    <article class="location-card reveal">
+
+                        <div class="location-content">
+
+                            <div class="location-top">
+
+                                <span class="location-icon">
+                                    <svg class="icon" aria-hidden="true">
+                                        <use href="#i-pin"/>
+                                    </svg>
+                                </span>
+
+                                <span class="location-city">
+                                    Canoas - RS
+                                </span>
+
+                            </div>
+
+                            <h3>Intercity Canoas</h3>
+
+                            <span class="location-spec">
+
+                                <svg class="icon" aria-hidden="true">
+                                    <use href="#i-slim"/>
+                                </svg>
+
+                                Totem LED Vertical 43"
+
+                            </span>
+
+                            <p>
+                                Ambiente comercial em Canoas preparado
+                                para comunicação digital em tela vertical
+                                de alta definição.
+                            </p>
+
+                            <address class="location-address">
+
+                                <svg class="icon" aria-hidden="true">
+                                    <use href="#i-pin"/>
+                                </svg>
+
+                                <span>
+                                    Av. Getúlio Vargas, 5337 - Centro,
+                                    Canoas - RS
+                                </span>
+
+                            </address>
+
+                            <div class="audience-panel">
+
+                                <span class="audience-icon">
+                                    <svg class="icon" aria-hidden="true">
+                                        <use href="#i-users"/>
+                                    </svg>
+                                </span>
+
+                                <div class="audience-content">
+
+                                    <span class="audience-label">
+                                        FLUXO MENSAL ESTIMADO
+                                    </span>
+
+                                    <strong class="audience-value">
+                                        +85 mil
+                                        <span>pessoas/mês</span>
+                                    </strong>
+
+                                    <p>
+                                        Fluxo estimado de público executivo,
+                                        hóspedes e eventos.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <button type="button"
+                                class="map-preview map-canoas"
+                                data-map="intercity-canoas"
+                                aria-label="Ver localização do Intercity Canoas no mapa">
+
+                            <span class="map-grid" aria-hidden="true"></span>
+
+                            <span class="map-block map-block-one" aria-hidden="true"></span>
+                            <span class="map-block map-block-two" aria-hidden="true"></span>
+                            <span class="map-block map-block-three" aria-hidden="true"></span>
+
+                            <span class="map-road map-road-one" aria-hidden="true"></span>
+                            <span class="map-road map-road-two" aria-hidden="true"></span>
+                            <span class="map-road map-road-three" aria-hidden="true"></span>
+
+                            <span class="map-preview-label">
+                                CANOAS / RS
+                            </span>
+
+                            <span class="map-compass">
+
+                                <svg class="icon" aria-hidden="true">
+                                    <use href="#i-compass"/>
+                                </svg>
+
+                            </span>
+
+                            <span class="map-marker">
+
+                                <span class="map-marker-pulse"></span>
+
+                                <span class="map-marker-core">
+                                    <svg class="icon" aria-hidden="true">
+                                        <use href="#i-pin"/>
+                                    </svg>
+                                </span>
+
+                            </span>
+
+                            <span class="map-point-name">
+                                Intercity Canoas
+                            </span>
+
+                            <span class="map-action">
+
+                                <svg class="icon" aria-hidden="true">
+                                    <use href="#i-map"/>
+                                </svg>
+
+                                <span>Ver localização no mapa</span>
+
+                                <svg class="icon" aria-hidden="true">
+                                    <use href="#i-up-right"/>
+                                </svg>
+
+                            </span>
+
+                            <span class="map-disclaimer">
+                                Mapa ilustrativo
+                            </span>
+
+                        </button>
+
+                        <div class="location-bottom">
+
+                            <p class="location-note">
+
+                                <svg class="icon" aria-hidden="true">
+                                    <use href="#i-info"/>
+                                </svg>
+
+                                Disponibilidade e instalação
+                                sujeitas a confirmação.
+
+                            </p>
+
+                            <button type="button"
+                                    class="button button-outline"
+                                    data-quote
+                                    data-point="Intercity Canoas - Canoas">
+
+                                Consultar este ponto
+
+                                <svg class="icon" aria-hidden="true">
+                                    <use href="#i-arrow"/>
+                                </svg>
+
+                            </button>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+                <p class="section-note audience-disclaimer reveal">
+
+                    <svg class="icon" aria-hidden="true">
+                        <use href="#i-info"/>
+                    </svg>
+
+                    Os dados de circulação representam estimativas
+                    comerciais de fluxo mensal dos locais e não
+                    correspondem a impressões publicitárias auditadas
+                    ou pessoas únicas alcançadas.
+
+                </p>
+
+                <div class="mediakit-banner reveal">
+
+                    <span class="mediakit-banner-icon">
+
+                        <svg class="icon" aria-hidden="true">
+                            <use href="#i-file"/>
+                        </svg>
+
+                    </span>
+
+                    <div class="mediakit-banner-content">
+
+                        <h3>Leve nossos pontos ao seu planejamento de mídia.</h3>
+
+                        <p>
+                            Apresente os dados comerciais da Vértice Mídia
+                            à sua equipe de marketing, agência ou departamento
+                            de comunicação em um documento consolidado.
+                        </p>
+
+                    </div>
+
+                    <button type="button"
+                            class="button button-outline mediakit-button"
+                            data-mediakit>
+
+                        <svg class="icon" aria-hidden="true">
+                            <use href="#i-cloud"/>
+                        </svg>
+
+                        Baixar Mídia Kit (PDF)
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- =============================================
+             CONTATO E CONVERSÃO
+        ============================================== -->
+
+        <section id="contato"
+                 class="section contact-section shell"
+                 aria-labelledby="contact-title">
+
+            <div class="contact-panel reveal">
+
+                <div class="contact-grid" aria-hidden="true"></div>
+                <div class="contact-glow" aria-hidden="true"></div>
+
+                <div class="contact-content">
+
+                    <span class="eyebrow contact-eyebrow">
+                        <span class="status-dot" aria-hidden="true"></span>
+                        SUA PRÓXIMA CAMPANHA COMEÇA AQUI
+                    </span>
+
+                    <h2 id="contact-title">
+                        Coloque sua marca<br>
+                        em <span>evidência.</span>
+                    </h2>
+
+                    <p>
+                        Transforme presença em oportunidades.
+                        Converse com nossa equipe e descubra
+                        o formato de mídia mais adequado
+                        para os objetivos do seu negócio.
+                    </p>
+
+                    <button type="button"
+                            class="button button-white conversion-button"
+                            data-quote>
+
+                        <svg class="icon" aria-hidden="true">
+                            <use href="#i-whatsapp"/>
+                        </svg>
+
+                        <span>Quero anunciar minha marca</span>
+
+                    </button>
+
+                    <span class="contact-caption">
+                        Atendimento comercial personalizado.
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- =================================================
+         FOOTER CENTRALIZADO
+    ================================================== -->
+
+    <footer class="site-footer">
+
+        <a class="brand footer-brand"
+           href="#inicio"
+           aria-label="Vértice Mídia, voltar ao início">
+
+            <img class="brand-logo"
+                 src="logov.png"
+                 width="42"
+                 height="42"
+                 alt="">
+
+            <span class="brand-name">
+                <span class="brand-vertice">VÉRTICE</span>
+                <span class="brand-midia">MÍDIA</span>
+            </span>
+
+        </a>
+
+        <div class="footer-socials" aria-label="Redes sociais">
+
+            <a class="social-link"
+               id="instagram-link"
+               href="https://www.instagram.com/vertice_outdoor/?hl=en"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="Instagram da Vértice Mídia"
+               title="Instagram">
+
+                <svg class="icon" aria-hidden="true">
+                    <use href="#i-instagram"/>
+                </svg>
+
+            </a>
+
+            <a class="social-link"
+               id="whatsapp-link"
+               href="https://wa.me/5594992173050"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="WhatsApp da Vértice Mídia"
+               title="WhatsApp">
+
+                <svg class="icon" aria-hidden="true">
+                    <use href="#i-whatsapp"/>
+                </svg>
+
+            </a>
+
+            <a class="social-link"
+               id="linkedin-link"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="LinkedIn da Vértice Mídia"
+               title="LinkedIn"
+               hidden>
+
+                <svg class="icon" aria-hidden="true">
+                    <use href="#i-linkedin"/>
+                </svg>
+
+            </a>
+
+        </div>
+
+        <div class="footer-legal">
+
+            <button type="button"
+                    class="legal-link"
+                    data-legal="terms">
+                Termos de Uso
+            </button>
+
+            <span class="footer-separator" aria-hidden="true"></span>
+
+            <button type="button"
+                    class="legal-link"
+                    data-legal="privacy">
+                Política de Privacidade
+            </button>
+
+        </div>
+
+        <p class="copyright">
+            &copy; <span id="current-year">2026</span>
+            Vértice Mídia. Todos os direitos reservados.
+        </p>
+
+    </footer>
+
+    <!-- =================================================
+         FLOATING DOCK INFERIOR
+    ================================================== -->
+
+    <nav class="dock"
+         id="floating-dock"
+         aria-label="Navegação principal">
+
+        <span class="dock-slider" aria-hidden="true"></span>
+
+        <a class="dock-item is-active"
+           href="#inicio"
+           aria-current="location"
+           draggable="false">
+
+            <svg class="icon" aria-hidden="true">
+                <use href="#i-home"/>
+            </svg>
+
+            <span>Início</span>
+
+        </a>
+
+        <a class="dock-item"
+           href="#vantagens"
+           draggable="false">
+
+            <svg class="icon" aria-hidden="true">
+                <use href="#i-grid"/>
+            </svg>
+
+            <span>Vantagens</span>
+
+        </a>
+
+        <a class="dock-item"
+           href="#galeria"
+           draggable="false">
+
+            <svg class="icon" aria-hidden="true">
+                <use href="#i-gallery"/>
+            </svg>
+
+            <span>Pontos</span>
+
+        </a>
+
+        <a class="dock-item"
+           href="#contato"
+           draggable="false">
+
+            <svg class="icon" aria-hidden="true">
+                <use href="#i-chat"/>
+            </svg>
+
+            <span>Contato</span>
+
+        </a>
+
+    </nav>
+
+    <!-- =================================================
+         MODAL DE ORÇAMENTO
+    ================================================== -->
+
+    <dialog id="quote-dialog"
+            class="modal quote-modal"
+            aria-labelledby="quote-title"
+            aria-describedby="quote-description">
+
+        <div class="modal-inner">
+
+            <div class="modal-header">
+
+                <span class="modal-icon">
+                    <svg class="icon" aria-hidden="true">
+                        <use href="#i-chat"/>
+                    </svg>
+                </span>
+
+                <button type="button"
+                        class="modal-close"
+                        data-close
+                        aria-label="Fechar formulário de orçamento"
+                        autofocus>
+
+                    <svg class="icon" aria-hidden="true">
+                        <use href="#i-close"/>
+                    </svg>
+
+                </button>
+
+            </div>
+
+            <div class="modal-heading">
+
+                <span class="eyebrow">
+                    ATENDIMENTO COMERCIAL
+                </span>
+
+                <h2 id="quote-title">
+                    Planeje sua campanha.
+                </h2>
+
+                <p id="quote-description">
+                    Preencha os dados abaixo para solicitar uma
+                    proposta personalizada de veiculação pelo WhatsApp.
+                </p>
+
+            </div>
+
+            <form id="quote-form" novalidate>
+
+                <div class="form-grid">
+
+                    <div class="form-field form-full">
+
+                        <label for="quote-name">
+                            Nome do responsável
+                        </label>
+
+                        <input id="quote-name"
+                               name="name"
+                               type="text"
+                               placeholder="Seu nome completo"
+                               autocomplete="name"
+                               minlength="3"
+                               maxlength="100"
+                               required>
+
+                    </div>
+
+                    <div class="form-field">
+
+                        <label for="quote-company">
+                            Empresa / Marca
+                        </label>
+
+                        <input id="quote-company"
+                               name="company"
+                               type="text"
+                               placeholder="Nome da empresa"
+                               autocomplete="organization"
+                               minlength="2"
+                               maxlength="120"
+                               required>
+
+                    </div>
+
+                    <div class="form-field">
+
+                        <label for="quote-segment">
+                            Segmento de atuação
+                        </label>
+
+                        <input id="quote-segment"
+                               name="segment"
+                               type="text"
+                               placeholder="Ex.: Varejo, saúde"
+                               minlength="2"
+                               maxlength="100"
+                               required>
+
+                    </div>
+
+                    <div class="form-field">
+
+                        <label for="quote-campaign">
+                            Objetivo da campanha
+                        </label>
+
+                        <select id="quote-campaign"
+                                name="campaign"
+                                required>
+
+                            <option value="">Selecione o objetivo</option>
+                            <option value="Divulgação de marca">Divulgação de marca</option>
+                            <option value="Promoção relâmpago">Promoção relâmpago</option>
+                            <option value="Lançamento">Lançamento</option>
+                            <option value="Tráfego local">Tráfego local</option>
+                            <option value="Divulgação institucional">Divulgação institucional</option>
+                            <option value="Outro objetivo">Outro objetivo</option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="form-field">
+
+                        <label for="quote-duration">
+                            Tempo de veiculação
+                        </label>
+
+                        <select id="quote-duration"
+                                name="duration"
+                                required>
+
+                            <option value="">Selecione o período</option>
+                            <option value="15 dias">15 dias</option>
+                            <option value="1 mês">1 mês</option>
+                            <option value="3 meses">3 meses</option>
+                            <option value="6 meses">6 meses</option>
+                            <option value="Plano contínuo">Plano contínuo</option>
+                            <option value="A definir">A definir</option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="form-field">
+
+                        <label for="quote-plan">
+                            Plano de interesse
+                        </label>
+
+                        <select id="quote-plan" name="plan">
+
+                            <option value="">Ainda não definido</option>
+                            <option value="Básico">Básico (10 segundos)</option>
+                            <option value="Destaque">Destaque (15 segundos)</option>
+                            <option value="Premium">Premium (20 a 30 segundos)</option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="form-field">
+
+                        <label for="quote-point">
+                            Ponto de interesse
+                        </label>
+
+                        <select id="quote-point" name="point">
+
+                            <option value="">Ainda não definido</option>
+
+                            <option value="Pop Center - Porto Alegre">
+                                Pop Center - Porto Alegre
+                            </option>
+
+                            <option value="Intercity Canoas - Canoas">
+                                Intercity Canoas - Canoas
+                            </option>
+
+                            <option value="Múltiplos pontos">
+                                Múltiplos pontos
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                    <fieldset class="form-field form-full radio-field">
+
+                        <legend>
+                            Já possui arte ou vídeo para exibição?
+                        </legend>
+
+                        <div class="radio-options">
+
+                            <label class="radio-option">
+
+                                <input type="radio"
+                                       name="creative"
+                                       value="Sim, já possuo"
+                                       required>
+
+                                <span>Sim, já possuo</span>
+
+                            </label>
+
+                            <label class="radio-option">
+
+                                <input type="radio"
+                                       name="creative"
+                                       value="Preciso de criação"
+                                       required>
+
+                                <span>Preciso de criação</span>
+
+                            </label>
+
+                        </div>
+
+                    </fieldset>
+
+                </div>
+
+                <div id="form-status"
+                     class="form-status"
+                     role="status"
+                     aria-live="polite"
+                     hidden>
+
+                    <span id="form-status-text"></span>
+
+                    <div id="form-status-actions"
+                         class="form-status-actions"
+                         hidden>
+
+                        <a id="whatsapp-message-link"
+                           class="inline-link"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           hidden>
+                            Abrir mensagem novamente
+                        </a>
+
+                        <a id="whatsapp-fallback"
+                           class="inline-link"
+                           href="https://wa.me/5594992173050"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            Abrir WhatsApp diretamente
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <p class="form-privacy">
+
+                    Seus dados serão incluídos na mensagem
+                    de atendimento comercial. Consulte nossa
+
+                    <button type="button"
+                            class="inline-link"
+                            data-legal="privacy">
+                        Política de Privacidade
+                    </button>.
+
+                </p>
+
+                <button type="submit"
+                        class="button button-primary form-submit submit-button">
+
+                    <svg class="icon" aria-hidden="true">
+                        <use href="#i-whatsapp"/>
+                    </svg>
+
+                    <span>Continuar no WhatsApp</span>
+
+                    <svg class="icon" aria-hidden="true">
+                        <use href="#i-arrow"/>
+                    </svg>
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </dialog>
+
+    <!-- =================================================
+         MODAL DE ESCOLHA DE MAPAS
+    ================================================== -->
+
+    <dialog id="map-dialog"
+            class="modal map-modal"
+            aria-labelledby="map-title"
+            aria-describedby="map-description">
+
+        <div class="modal-inner">
+
+            <div class="modal-header">
+
+                <span class="modal-icon">
+                    <svg class="icon" aria-hidden="true">
+                        <use href="#i-map"/>
+                    </svg>
+                </span>
+
+                <button type="button"
+                        class="modal-close"
+                        data-close
+                        aria-label="Fechar seletor de mapas"
+                        autofocus>
+
+                    <svg class="icon" aria-hidden="true">
+                        <use href="#i-close"/>
+                    </svg>
+
+                </button>
+
+            </div>
+
+            <div class="modal-heading">
+
+                <span class="eyebrow">
+                    LOCALIZAÇÃO DO PONTO
+                </span>
+
+                <h2 id="map-title">Localização</h2>
+
+                <p id="map-description">
+                    Escolha seu aplicativo de mapas preferido.
+                </p>
+
+            </div>
+
+            <div class="map-address">
+
+                <svg class="icon" aria-hidden="true">
+                    <use href="#i-pin"/>
+                </svg>
+
+                <div>
+                    <small>ENDEREÇO</small>
+                    <address id="map-address-text"></address>
+                </div>
+
+            </div>
+
+            <div class="map-options">
+
+                <a id="google-maps-link"
+                   class="map-option"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <span class="map-option-icon google-map-icon">
+                        <svg class="icon" aria-hidden="true">
+                            <use href="#i-pin"/>
+                        </svg>
+                    </span>
+
+                    <span class="map-option-content">
+                        <strong>Abrir no Google Maps</strong>
+                        <small>Navegação pelo Google Maps</small>
+                    </span>
+
+                    <svg class="icon map-option-arrow" aria-hidden="true">
+                        <use href="#i-up-right"/>
+                    </svg>
+
+                </a>
+
+                <a id="apple-maps-link"
+                   class="map-option"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <span class="map-option-icon apple-map-icon">
+                        <svg class="icon" aria-hidden="true">
+                            <use href="#i-compass"/>
+                        </svg>
+                    </span>
+
+                    <span class="map-option-content">
+                        <strong>Abrir no Maps do iOS</strong>
+                        <small>Navegação pelo Apple Maps</small>
+                    </span>
+
+                    <svg class="icon map-option-arrow" aria-hidden="true">
+                        <use href="#i-up-right"/>
+                    </svg>
+
+                </a>
+
+            </div>
+
+            <p class="map-modal-note">
+                A localização será aberta em uma nova aba
+                ou no aplicativo de mapas disponível no seu dispositivo.
+            </p>
+
+        </div>
+
+    </dialog>
+
+    <!-- =================================================
+         MODAL DE MÍDIA KIT
+    ================================================== -->
+
+    <dialog id="mediakit-dialog"
+            class="modal mediakit-modal"
+            aria-labelledby="mediakit-title"
+            aria-describedby="mediakit-description">
+
+        <div class="modal-inner">
+
+            <div class="modal-header">
+
+                <span class="modal-icon">
+                    <svg class="icon" aria-hidden="true">
+                        <use href="#i-file"/>
+                    </svg>
+                </span>
+
+                <button type="button"
+                        class="modal-close"
+                        data-close
+                        aria-label="Fechar mídia kit"
+                        autofocus>
+
+                    <svg class="icon" aria-hidden="true">
+                        <use href="#i-close"/>
+                    </svg>
+
+                </button>
+
+            </div>
+
+            <div class="modal-heading">
+
+                <span class="eyebrow">
+                    APRESENTAÇÃO COMERCIAL
+                </span>
+
+                <h2 id="mediakit-title">
+                    Mídia Kit.
+                </h2>
+
+                <p id="mediakit-description">
+                    Informações comerciais e técnicas da nossa rede
+                    de mídia DOOH para marcas, agências e gestores
+                    de marketing.
+                </p>
+
+            </div>
+
+            <div id="mediakit-preview"
+                 class="mediakit-preview">
+            </div>
+
+            <div class="mediakit-modal-actions">
+
+                <button type="button"
+                        class="button button-primary"
+                        id="mediakit-print">
+
+                    <svg class="icon" aria-hidden="true">
+                        <use href="#i-cloud"/>
+                    </svg>
+
+                    Salvar / Baixar PDF
+
+                </button>
+
+                <button type="button"
+                        class="button button-outline"
+                        data-close>
+                    Fechar
+                </button>
+
+            </div>
+
+            <p class="mediakit-print-note">
+
+                <svg class="icon" aria-hidden="true">
+                    <use href="#i-info"/>
+                </svg>
+
+                Na janela de impressão, selecione Salvar como PDF
+                ou a opção de exportação disponível no seu dispositivo.
+
+            </p>
+
+            <p id="mediakit-status"
+               class="form-status"
+               role="status"
+               aria-live="polite"
+               hidden>
+            </p>
+
+        </div>
+
+    </dialog>
+
+    <!-- =================================================
+         TEMPLATE ÚNICO DO MÍDIA KIT
+    ================================================== -->
+
+    <template id="mediakit-template">
+
+        <article class="kit-document">
+
+            <header class="kit-header">
+
+                <div class="kit-brand">
+
+                    <img class="brand-logo"
+                         src="logov.png"
+                         width="42"
+                         height="42"
+                         alt="">
+
+                    <span class="brand-name">
+                        <span class="brand-vertice">VÉRTICE</span>
+                        <span class="brand-midia">MÍDIA</span>
+                    </span>
+
+                </div>
+
+                <span class="kit-edition">
+                    MÍDIA KIT / <span data-kit-year>2026</span>
+                </span>
+
+            </header>
+
+            <div class="kit-intro">
+
+                <span class="kit-kicker">
+                    PUBLICIDADE DIGITAL OUT OF HOME
+                </span>
+
+                <h2>Presença que conecta marcas ao público.</h2>
+
+                <p>
+                    Rede de publicidade digital em telas verticais
+                    para campanhas comerciais, institucionais e
+                    promocionais em Porto Alegre e Canoas.
+                </p>
+
+            </div>
+
+            <section class="kit-section">
+
+                <h3>
+                    <span>01</span>
+                    Pontos de mídia e audiência
+                </h3>
+
+                <div class="kit-locations">
+
+                    <div class="kit-location">
+
+                        <small>PORTO ALEGRE / RS</small>
+
+                        <h4>Pop Center</h4>
+
+                        <strong class="kit-audience">
+                            +450 mil/mês
+                        </strong>
+
+                        <p class="kit-flow-label">
+                            Fluxo estimado de pessoas
+                        </p>
+
+                        <address>
+                            Av. Júlio de Castilhos, 150<br>
+                            Centro Histórico, Porto Alegre - RS
+                        </address>
+
+                        <p>Circulação no varejo central.</p>
+
+                    </div>
+
+                    <div class="kit-location">
+
+                        <small>CANOAS / RS</small>
+
+                        <h4>Intercity Canoas</h4>
+
+                        <strong class="kit-audience">
+                            +85 mil/mês
+                        </strong>
+
+                        <p class="kit-flow-label">
+                            Fluxo estimado de pessoas
+                        </p>
+
+                        <address>
+                            Av. Getúlio Vargas, 5337<br>
+                            Centro, Canoas - RS
+                        </address>
+
+                        <p>Público executivo, hóspedes e eventos.</p>
+
+                    </div>
+
+                </div>
+
+                <p class="kit-disclaimer">
+                    Estimativas comerciais de circulação, sem auditoria
+                    independente de impressões ou visitantes únicos.
+                    Disponibilidade e operação dos pontos sujeitas
+                    a confirmação.
+                </p>
+
+            </section>
+
+            <section class="kit-section">
+
+                <h3>
+                    <span>02</span>
+                    Especificações técnicas
+                </h3>
+
+                <div class="kit-specifications">
+
+                    <div class="kit-spec">
+
+                        <svg class="icon" aria-hidden="true">
+                            <use href="#i-slim"/>
+                        </svg>
+
+                        <div>
+                            <small>Equipamento</small>
+                            <strong>Totem LED Vertical 43"</strong>
+                        </div>
+
+                    </div>
+
+                    <div class="kit-spec">
+
+                        <svg class="icon" aria-hidden="true">
+                            <use href="#i-image"/>
+                        </svg>
+
+                        <div>
+                            <small>Resolução Full HD</small>
+                            <strong>1080 x 1920 px</strong>
+                        </div>
+
+                    </div>
+
+                    <div class="kit-spec">
+
+                        <svg class="icon" aria-hidden="true">
+                            <use href="#i-gallery"/>
+                        </svg>
+
+                        <div>
+                            <small>Proporção</small>
+                            <strong>9:16 Vertical</strong>
+                        </div>
+
+                    </div>
+
+                    <div class="kit-spec">
+
+                        <svg class="icon" aria-hidden="true">
+                            <use href="#i-play"/>
+                        </svg>
+
+                        <div>
+                            <small>Formatos aceitos</small>
+                            <strong>MP4, JPG e PNG</strong>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <section class="kit-section">
+
+                <h3>
+                    <span>03</span>
+                    Planos e condições comerciais
+                </h3>
+
+                <div class="kit-table-wrap">
+
+                    <table class="kit-table">
+
+                        <thead>
+
+                            <tr>
+                                <th scope="col">Plano</th>
+                                <th scope="col">Inserção</th>
+                                <th scope="col">Frequência</th>
+                                <th scope="col">Valor</th>
+                            </tr>
+
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+                                <th scope="row">Básico</th>
+                                <td>10s</td>
+                                <td>Padrão</td>
+                                <td>Sob consulta</td>
+                            </tr>
+
+                            <tr class="kit-featured-row">
+                                <th scope="row">Destaque</th>
+                                <td>15s</td>
+                                <td>Ampliada</td>
+                                <td>Sob consulta</td>
+                            </tr>
+
+                            <tr>
+                                <th scope="row">Premium</th>
+                                <td>20 a 30s</td>
+                                <td>Alta frequência</td>
+                                <td>Sob consulta</td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+                <p class="kit-disclaimer">
+                    Frequências, períodos, disponibilidade e valores
+                    são formalizados na proposta comercial de acordo
+                    com o ponto e o plano escolhido.
+                </p>
+
+            </section>
+
+            <div class="kit-contact">
+
+                <div>
+
+                    <span class="kit-kicker">
+                        ATENDIMENTO COMERCIAL
+                    </span>
+
+                    <h3>Planeje sua próxima campanha.</h3>
+
+                    <p>
+                        Solicite uma proposta personalizada
+                        para sua marca ou agência.
+                    </p>
+
+                </div>
+
+                <div class="kit-contact-details">
+
+                    <strong>Vértice Mídia</strong>
+
+                    <span>Porto Alegre e Canoas / RS</span>
+
+                    <a data-kit-whatsapp
+                       href="https://wa.me/5594992173050"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        +55 (94) 99217-3050
+                    </a>
+
+                    <a data-kit-website
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       hidden>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <footer class="kit-footer">
+
+                <span>VÉRTICE MÍDIA | MÍDIA DOOH</span>
+
+                <span>
+                    Documento comercial |
+                    <span data-kit-year>2026</span>
+                </span>
+
+            </footer>
+
         </article>
-        <article class="plan-card plan-featured">
-          <div class="plan-top"><h3>Destaque</h3><span class="plan-badge">Em destaque</span></div>
-          <p class="plan-price">Consulte valores</p>
-          <p class="plan-description">Maior tempo de tela e mais repetições por hora.</p>
-          <div class="plan-specs"><span><svg aria-hidden="true" class="icon"><use href="#i-clock"/></svg>Inserções de 15 segundos</span><span><svg aria-hidden="true" class="icon"><use href="#i-repeat"/></svg>Frequência ampliada na grade</span></div>
-          <ul class="plan-benefits"><li><svg aria-hidden="true" class="icon"><use href="#i-check"/></svg><span>Mais inserções por ciclo de programação</span></li><li><svg aria-hidden="true" class="icon"><use href="#i-check"/></svg><span>Ideal para campanhas promocionais e lançamento de serviços</span></li><li><svg aria-hidden="true" class="icon"><use href="#i-check"/></svg><span>Troca de criativo sob consulta durante a vigência</span></li></ul>
-          <button type="button" class="button button-primary" data-quote data-plan="Destaque" aria-label="Solicitar orçamento do plano Destaque">Solicitar orçamento <svg aria-hidden="true" class="icon"><use href="#i-arrow"/></svg></button>
-        </article>
-        <article class="plan-card">
-          <div class="plan-top"><h3>Premium</h3></div>
-          <p class="plan-price">Consulte valores</p>
-          <p class="plan-description">Máxima recorrência e prioridade para campanhas estratégicas.</p>
-          <div class="plan-specs"><span><svg aria-hidden="true" class="icon"><use href="#i-clock"/></svg>Inserções de 20 a 30 segundos</span><span><svg aria-hidden="true" class="icon"><use href="#i-repeat"/></svg>Alta frequência na programação</span></div>
-          <ul class="plan-benefits"><li><svg aria-hidden="true" class="icon"><use href="#i-check"/></svg><span>Maior tempo de exibição para mensagens completas</span></li><li><svg aria-hidden="true" class="icon"><use href="#i-check"/></svg><span>Prioridade de rotação na grade diária</span></li><li><svg aria-hidden="true" class="icon"><use href="#i-check"/></svg><span>Atendimento consultivo dedicado para múltiplos pontos</span></li></ul>
-          <button type="button" class="button button-outline" data-quote data-plan="Premium" aria-label="Solicitar orçamento do plano Premium">Solicitar orçamento <svg aria-hidden="true" class="icon"><use href="#i-arrow"/></svg></button>
-        </article>
-      </div>
-    </section>
-    <section id="pontos" class="section locations-section" aria-labelledby="locations-title"><div class="shell">
-      <div class="section-heading"><div><span class="eyebrow">04 / PONTOS COMERCIAIS</span><h2 id="locations-title">Onde anunciar</h2></div><p>Pontos comerciais em Porto Alegre e Região Metropolitana. Consulte nossa equipe para confirmar disponibilidade e cronograma de instalação em cada local.</p></div>
-      <div class="locations-grid">
-        <article class="location-card">
-          <div class="location-top"><span class="feature-icon"><svg aria-hidden="true" class="icon"><use href="#i-pin"/></svg></span><span class="location-tag">Porto Alegre — RS</span></div>
-          <h3>Pop Center</h3><p class="location-description">Ponto comercial estratégico no centro de Porto Alegre para marcas que buscam presença visual contínua no varejo urbano.</p>
-          <div class="location-spec"><svg aria-hidden="true" class="icon"><use href="#i-slim"/></svg> Totem LED Vertical 43&quot;</div>
-          <p class="location-note"><svg aria-hidden="true" class="icon"><use href="#i-info"/></svg> Disponibilidade e instalação sujeitas a confirmação.</p>
-          <button type="button" class="button button-outline" data-quote data-point="Pop Center — Porto Alegre" aria-label="Consultar este ponto: Pop Center">Consultar este ponto <svg aria-hidden="true" class="icon"><use href="#i-arrow"/></svg></button>
-        </article>
-        <article class="location-card">
-          <div class="location-top"><span class="feature-icon"><svg aria-hidden="true" class="icon"><use href="#i-pin"/></svg></span><span class="location-tag">Canoas — RS</span></div>
-          <h3>Intercity Canoas</h3><p class="location-description">Ambiente comercial em Canoas preparado para comunicação digital em tela vertical de alta definição.</p>
-          <div class="location-spec"><svg aria-hidden="true" class="icon"><use href="#i-slim"/></svg> Totem LED Vertical 43&quot;</div>
-          <p class="location-note"><svg aria-hidden="true" class="icon"><use href="#i-info"/></svg> Disponibilidade e instalação sujeitas a confirmação.</p>
-          <button type="button" class="button button-outline" data-quote data-point="Intercity Canoas — Canoas" aria-label="Consultar este ponto: Intercity Canoas">Consultar este ponto <svg aria-hidden="true" class="icon"><use href="#i-arrow"/></svg></button>
-        </article>
-      </div>
-    </div></section>
-    <section id="contato" class="section shell" aria-labelledby="contact-title">
-      <div class="conversion"><div class="conversion-decoration" aria-hidden="true"></div><span class="eyebrow">05 / VAMOS CONVERSAR</span><h2 id="contact-title">Coloque sua marca<br>em evidência.</h2><p>Conte seus objetivos e receba uma proposta de mídia DOOH alinhada à sua campanha. Escolha o período e os pontos disponíveis para anunciar.</p><button type="button" class="button button-white" data-quote><svg aria-hidden="true" class="icon"><use href="#i-whatsapp"/></svg> Quero anunciar minha marca <svg aria-hidden="true" class="icon"><use href="#i-arrow"/></svg></button><span class="conversion-note">Atendimento via WhatsApp · Solicitação sem compromisso</span></div>
-    </section>
-  </main>
-  <footer class="site-footer shell"><a class="brand" href="#inicio" aria-label="Vértice Mídia, início"><img class="brand-logo" src="logov.png" width="42" height="42" alt=""><span class="brand-name"><span class="brand-vertice">VÉRTICE</span> <span class="brand-midia">MÍDIA</span></span></a><nav class="social-links" aria-label="Redes sociais"><a class="social-link" data-social="instagram" aria-label="Instagram" aria-disabled="true" title="Instagram — link a configurar"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01" stroke-width="2.8"/></svg></a><a class="social-link" data-social="whatsapp" aria-label="WhatsApp" aria-disabled="true" title="WhatsApp — link a configurar"><svg aria-hidden="true" class="icon"><use href="#i-whatsapp"/></svg></a><a class="social-link" data-social="linkedin" aria-label="LinkedIn" aria-disabled="true" title="LinkedIn — link a configurar"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7m0-10h.01M12 17v-7m0 3a3 3 0 0 1 6 0v4"/></svg></a></nav><div class="legal-links"><button type="button" data-legal="terms">Termos de Uso</button><button type="button" data-legal="privacy">Política de Privacidade</button></div><p>© <span id="year"></span> Vértice Mídia. Todos os direitos reservados.</p></footer>
-  <nav class="dock" aria-label="Navegação principal">
-    <span class="dock-slider" aria-hidden="true"></span>
-    <a class="dock-item is-active" href="#inicio" aria-current="location"><svg aria-hidden="true" class="icon"><use href="#i-home"/></svg><span>Início</span></a>
-    <a class="dock-item" href="#vantagens"><svg aria-hidden="true" class="icon"><use href="#i-grid"/></svg><span>Vantagens</span></a>
-    <a class="dock-item" href="#galeria"><svg aria-hidden="true" class="icon"><use href="#i-pin"/></svg><span>Pontos</span></a>
-    <a class="dock-item" href="#contato"><svg aria-hidden="true" class="icon"><use href="#i-chat"/></svg><span>Contato</span></a>
-  </nav>
-  <dialog id="quote-dialog" class="modal" aria-labelledby="quote-title"><div class="modal-content"><header class="modal-header"><div><span class="eyebrow">PROPOSTA DE MÍDIA DOOH</span><h2 id="quote-title">Planeje sua campanha</h2></div><button type="button" class="close-button" data-close aria-label="Fechar orçamento"><svg aria-hidden="true" class="icon"><use href="#i-close"/></svg></button></header><p class="modal-intro">Informe os detalhes da sua campanha para solicitar uma proposta de veiculação pelo WhatsApp.</p>
-    <form id="quote-form">
-      <div class="form-field"><label for="full-name">Nome do responsável</label><input id="full-name" name="name" autocomplete="name" required minlength="3" maxlength="100" placeholder="Seu nome completo"></div>
-      <div class="form-field"><label for="company">Empresa / marca</label><input id="company" name="company" autocomplete="organization" required minlength="2" maxlength="120" placeholder="Nome da empresa ou marca"></div>
-      <div class="form-field"><label for="segment">Segmento de atuação</label><input id="segment" name="segment" required minlength="2" maxlength="120" placeholder="Ex.: Gastronomia, varejo, serviços"></div>
-      <div class="form-grid">
-        <div class="form-field"><label for="campaign">Objetivo da campanha</label><select id="campaign" name="campaign" required><option value="">Selecione</option><option>Divulgação de marca</option><option>Promoção relâmpago</option><option>Lançamento</option><option>Tráfego local</option><option>Outro objetivo</option></select></div>
-        <div class="form-field"><label for="duration">Tempo de veiculação</label><select id="duration" name="duration" required><option value="">Selecione</option><option>15 dias</option><option>1 mês</option><option>3 meses</option><option>6 meses</option><option>Plano contínuo</option></select></div>
-      </div>
-      <div class="form-grid quote-interest">
-        <div class="form-field"><label for="plan">Plano de interesse</label><select id="plan" name="plan"><option value="">Ainda não definido</option><option>Básico</option><option>Destaque</option><option>Premium</option></select></div>
-        <div class="form-field"><label for="point">Ponto de interesse</label><select id="point" name="point"><option value="">Ainda não definido</option><option>Pop Center — Porto Alegre</option><option>Intercity Canoas — Canoas</option></select></div>
-      </div>
-      <fieldset class="form-field"><legend>Já possui arte ou vídeo para exibição?</legend><div class="radio-options"><label><input type="radio" name="creative" value="Sim, já possuo" required><span>Sim, já possuo</span></label><label><input type="radio" name="creative" value="Preciso de criação" required><span>Preciso de criação</span></label></div></fieldset>
-      <p class="form-note">Ao continuar, seus dados serão incluídos na mensagem do WhatsApp. Você poderá revisá-la antes de enviar. Consulte nossa <button type="button" data-legal="privacy">Política de Privacidade</button>.</p>
-      <p class="form-error" id="form-error" role="alert" hidden></p>
-      <a id="whatsapp-fallback" class="fallback-link" target="_blank" rel="noopener noreferrer" hidden>Abrir WhatsApp manualmente</a>
-      <button class="button button-primary submit-button" type="submit"><svg aria-hidden="true" class="icon"><use href="#i-whatsapp"/></svg> Continuar no WhatsApp <svg aria-hidden="true" class="icon"><use href="#i-arrow"/></svg></button>
-    </form></div></dialog>
-  <dialog id="legal-dialog" class="modal legal-modal" aria-labelledby="legal-title"><div class="modal-content"><header class="modal-header"><div><span class="eyebrow">INFORMAÇÕES LEGAIS</span><h2 id="legal-title"></h2></div><button class="close-button" type="button" data-close aria-label="Fechar documento"><svg aria-hidden="true" class="icon"><use href="#i-close"/></svg></button></header><div id="legal-body" class="legal-body"></div><button type="button" class="button button-outline legal-done" data-close>Fechar</button></div></dialog>
-  <!-- Textos-base demonstrativos: revise conforme os dados e práticas reais antes de publicar. -->
-  <template id="terms-template">
-    <p class="legal-notice">Minuta para revisão antes da publicação. Complete os dados da prestadora e as condições reais do serviço.</p>
-    <h3>1. Objeto do serviço</h3><p>A Vértice Mídia apresenta serviços de veiculação publicitária em mídia digital out of home (DOOH), mediante inserções em telas da rede. A contratação refere-se a espaço e tempo de exibição, não à aquisição ou locação de equipamentos.</p>
-    <h3>2. Proposta e contratação</h3><p>Valores, pontos de mídia, período, frequência, duração das inserções, formatos aceitos, prazos de entrega das peças e condições de pagamento dependem da proposta e do aceite das partes. A solicitação de orçamento não reserva inventário nem constitui contratação.</p>
-    <h3>3. Conteúdo publicitário</h3><p>O anunciante deve fornecer materiais lícitos, informações verídicas e autorizações de uso de marcas, imagens e demais conteúdos. A aprovação e a eventual criação ou adaptação das peças serão tratadas na proposta. Materiais incompatíveis com a legislação ou com as condições de veiculação poderão ser recusados.</p>
-    <h3>4. Exibição e disponibilidade</h3><p>Os ambientes ilustrados são referenciais. A disponibilidade e o cronograma de instalação dos pontos comerciais apresentados estão sujeitos a confirmação. Pontos ativos, programação, alterações, indisponibilidades, compensações e cancelamento serão definidos nas condições contratadas, observados os direitos aplicáveis. Não há garantia de vendas, conversões ou audiência individual.</p>
-    <h3>5. Atendimento</h3><p>Solicitações e esclarecimentos sobre campanhas podem ser encaminhados ao canal comercial informado no site, quando configurado.</p>
-  </template>
-  <template id="privacy-template">
-    <p class="legal-notice">Minuta para revisão. Antes de publicar, identifique o controlador, canal de privacidade, bases legais, destinatários e critérios de retenção conforme as práticas reais.</p>
-    <h3>1. Dados e finalidade</h3><p>O formulário da Vértice Mídia solicita nome do responsável, empresa ou marca, segmento, objetivo da campanha, período desejado, plano e ponto de interesse (quando selecionados) e disponibilidade de material publicitário. As informações são utilizadas para preparar a solicitação de proposta, responder ao contato e avaliar a viabilidade da veiculação.</p>
-    <h3>2. Processamento e WhatsApp</h3><p>Nesta versão, os dados são processados no navegador e incluídos na URL do WhatsApp quando você continua. Não são enviados a um backend próprio pelo formulário. Ao abrir o WhatsApp, as informações da solicitação são encaminhadas ao serviço de terceiro, sujeito às suas próprias regras. Revise a mensagem antes de enviá-la.</p>
-    <h3>3. Tratamento após o contato</h3><p>O tratamento das mensagens recebidas, eventual compartilhamento com prestadores, medidas de segurança, bases legais e prazos de retenção devem refletir as práticas efetivas da empresa e ser informados pelo controlador antes da publicação.</p>
-    <h3>4. Preferências e serviços externos</h3><p>A preferência de tema é armazenada no localStorage, quando disponível. O carregamento de fontes pelo Google Fonts pode transmitir informações técnicas da conexão. Esta versão não inclui ferramentas de análise ou rastreamento.</p>
-    <h3>5. Direitos do titular</h3><p>Os direitos relativos à proteção de dados podem ser exercidos junto ao controlador, conforme a legislação aplicável. O canal de privacidade deverá ser informado pela empresa antes da publicação.</p>
-  </template>
+
+    </template>
+
+    <!-- Área independente para exportação em PDF -->
+    <div id="mediakit-print-root" aria-hidden="true"></div>
+
+    <!-- =================================================
+         MODAL JURÍDICO
+    ================================================== -->
+
+    <dialog id="legal-dialog"
+            class="modal legal-modal"
+            aria-labelledby="legal-title">
+
+        <div class="modal-inner">
+
+            <div class="modal-header">
+
+                <span class="modal-icon">
+                    <svg class="icon" aria-hidden="true">
+                        <use href="#i-info"/>
+                    </svg>
+                </span>
+
+                <button type="button"
+                        class="modal-close"
+                        data-close
+                        aria-label="Fechar documento"
+                        autofocus>
+
+                    <svg class="icon" aria-hidden="true">
+                        <use href="#i-close"/>
+                    </svg>
+
+                </button>
+
+            </div>
+
+            <div class="modal-heading">
+
+                <span class="eyebrow">
+                    VÉRTICE MÍDIA / INFORMAÇÕES LEGAIS
+                </span>
+
+                <h2 id="legal-title"></h2>
+
+            </div>
+
+            <article id="legal-content"
+                     class="legal-content">
+            </article>
+
+        </div>
+
+    </dialog>
+
+    <!-- =================================================
+         TERMOS DE USO
+    ================================================== -->
+
+    <template id="terms-template">
+
+        <p>
+            Estes Termos de Uso apresentam as condições gerais
+            de utilização do site institucional da Vértice Mídia
+            e de solicitação de serviços de publicidade digital.
+        </p>
+
+        <h3>1. Objeto dos serviços</h3>
+
+        <p>
+            A Vértice Mídia atua na comercialização de espaços
+            publicitários em mídia digital DOOH, por meio de
+            telas e totens destinados à veiculação de campanhas.
+            O serviço não constitui venda ou locação dos equipamentos.
+        </p>
+
+        <h3>2. Propostas comerciais</h3>
+
+        <p>
+            Os planos apresentados possuem caráter informativo.
+            Valores, duração, frequência de inserções, disponibilidade
+            dos pontos e condições de pagamento serão definidos
+            na proposta comercial apresentada ao anunciante.
+        </p>
+
+        <h3>3. Conteúdo publicitário</h3>
+
+        <p>
+            O anunciante é responsável pela legitimidade das
+            informações, imagens, marcas, vídeos e demais materiais
+            fornecidos para veiculação, incluindo as respectivas
+            autorizações e direitos de propriedade intelectual.
+        </p>
+
+        <p>
+            Os materiais deverão respeitar a legislação aplicável
+            e as condições técnicas e editoriais acordadas
+            para cada ponto de mídia.
+        </p>
+
+        <h3>4. Disponibilidade e programação</h3>
+
+        <p>
+            A disponibilidade de cada ponto, os horários de
+            funcionamento e a programação das inserções estarão
+            sujeitos às condições operacionais e contratuais.
+            Eventuais alterações serão tratadas conforme o acordo
+            comercial celebrado entre as partes.
+        </p>
+
+        <h3>5. Contratação e cancelamento</h3>
+
+        <p>
+            A solicitação de orçamento pelo site não representa
+            contratação automática. As condições de contratação,
+            renovação, alteração e cancelamento serão formalizadas
+            na proposta ou instrumento contratual correspondente,
+            observada a legislação aplicável.
+        </p>
+
+        <h3>6. Propriedade intelectual</h3>
+
+        <p>
+            Os elementos institucionais, identidade visual e
+            materiais próprios da Vértice Mídia são protegidos
+            pela legislação aplicável de propriedade intelectual.
+        </p>
+
+        <h3>7. Atendimento</h3>
+
+        <p>
+            Dúvidas relativas aos serviços e às condições comerciais
+            poderão ser encaminhadas pelos canais oficiais de
+            atendimento disponibilizados neste site.
+        </p>
+
+    </template>
+
+    <!-- =================================================
+         POLÍTICA DE PRIVACIDADE
+    ================================================== -->
+
+    <template id="privacy-template">
+
+        <p>
+            Esta Política de Privacidade descreve o tratamento
+            de informações relacionado à utilização do site
+            institucional da Vértice Mídia.
+        </p>
+
+        <h3>1. Informações fornecidas pelo usuário</h3>
+
+        <p>
+            O formulário comercial solicita nome do responsável,
+            empresa, segmento de atuação, objetivo da campanha,
+            período de veiculação, plano, ponto de interesse e
+            disponibilidade de materiais publicitários.
+        </p>
+
+        <h3>2. Finalidade do tratamento</h3>
+
+        <p>
+            As informações são utilizadas para compreender as
+            necessidades do anunciante, realizar atendimento
+            comercial e elaborar propostas de veiculação publicitária,
+            conforme as bases legais aplicáveis.
+        </p>
+
+        <h3>3. Integração com WhatsApp</h3>
+
+        <p>
+            O formulário organiza as informações fornecidas em uma
+            mensagem e direciona o visitante ao WhatsApp.
+            O envio da mensagem é realizado pelo próprio usuário
+            na plataforma de comunicação.
+        </p>
+
+        <p>
+            O WhatsApp possui termos e políticas de privacidade
+            próprios. O processamento realizado por essa plataforma
+            está sujeito às respectivas condições de utilização.
+        </p>
+
+        <h3>4. Armazenamento local</h3>
+
+        <p>
+            O site utiliza o armazenamento local do navegador
+            para preservar a preferência entre o modo claro
+            e o modo escuro. Os campos preenchidos no formulário
+            não são gravados permanentemente nesse armazenamento
+            pelo código do site.
+        </p>
+
+        <h3>5. Tecnologias de publicidade e mensuração</h3>
+
+        <p>
+            O site utiliza o Meta Pixel, uma tecnologia de
+            publicidade e mensuração que pode coletar informações
+            sobre visitas, interações, navegador, dispositivo
+            e identificadores relacionados à navegação.
+        </p>
+
+        <p>
+            O tratamento dessas informações deve observar as
+            bases legais aplicáveis, os mecanismos de consentimento
+            quando necessários e as políticas da plataforma Meta.
+        </p>
+
+        <h3>6. Serviços externos</h3>
+
+        <p>
+            O site utiliza fontes disponibilizadas pelo Google Fonts
+            e oferece links para Google Maps, Apple Maps e redes
+            sociais. Esses serviços podem processar informações
+            técnicas de acordo com suas próprias políticas.
+        </p>
+
+        <h3>7. Retenção e segurança</h3>
+
+        <p>
+            As informações recebidas pelos canais comerciais
+            deverão ser mantidas pelo período necessário ao
+            atendimento, à execução dos serviços e ao cumprimento
+            das obrigações legais aplicáveis.
+        </p>
+
+        <h3>8. Direitos dos titulares</h3>
+
+        <p>
+            Nos termos da Lei Geral de Proteção de Dados Pessoais,
+            o titular poderá solicitar, quando aplicável, acesso,
+            correção, informações sobre o tratamento, eliminação
+            de dados e exercício dos demais direitos previstos
+            na legislação.
+        </p>
+
+        <h3>9. Contato</h3>
+
+        <p>
+            Solicitações relacionadas à privacidade e ao tratamento
+            de dados pessoais poderão ser encaminhadas pelos
+            canais oficiais de atendimento da Vértice Mídia.
+        </p>
+
+    </template>
+
+    <noscript>
+
+        <div class="noscript-notice">
+
+            Ative o JavaScript para utilizar os formulários,
+            os mapas e os modais.
+
+            <a href="https://wa.me/5594992173050"
+               target="_blank"
+               rel="noopener noreferrer">
+                Fale diretamente pelo WhatsApp.
+            </a>
+
+        </div>
+
+    </noscript>
+
 </body>
 </html>
