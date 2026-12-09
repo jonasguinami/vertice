@@ -1,2 +1,2 @@
 # vertice
-https:verticemidiaoutdoor.com
+https://verticemidiaoutdoor.com/
